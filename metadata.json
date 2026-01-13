@@ -1,0 +1,7 @@
+{
+  "name": "Collaba - University Verified Campus Ecosystem",
+  "description": "A trusted, campus-only platform for students to buy, sell, exchange skills, and collaborate securely using university-verified credentials.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
